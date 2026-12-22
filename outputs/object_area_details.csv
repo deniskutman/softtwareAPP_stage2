@@ -1,0 +1,36 @@
+index,image_id,object_label,role,area_pct
+1,144300,bus,original_scene_object,21.1
+1,144300,person,original_scene_object,0.51
+1,144300,neon blue,prompted_target,0.2
+2,117425,cup,original_scene_object,3.8
+2,117425,dining table,original_scene_object,31.74
+2,117425,person,original_scene_object,19.58
+2,117425,red umbrella,prompted_target,0.0
+3,290768,bottle,original_scene_object,5.9
+3,290768,cup,original_scene_object,7.13
+3,290768,purple elephant,prompted_target,0.0
+4,513567,car,original_scene_object,0.0
+4,513567,person,original_scene_object,66.07
+4,513567,gold metal,prompted_target,0.0
+5,385190,bottle,original_scene_object,0.0
+5,385190,person,original_scene_object,0.0
+5,385190,snow,prompted_target,28.82
+6,17182,apple,original_scene_object,0.0
+6,17182,chair,original_scene_object,6.85
+6,17182,astronaut,prompted_target,0.0
+7,2149,apple,original_scene_object,37.38
+7,2149,bowl,original_scene_object,46.05
+7,2149,golden crown,prompted_target,0.0
+8,132796,backpack,original_scene_object,13.91
+8,132796,bench,original_scene_object,1.13
+8,132796,chair,original_scene_object,3.02
+8,132796,person,original_scene_object,4.69
+8,132796,fire,prompted_target,0.0
+9,185472,backpack,original_scene_object,0.0
+9,185472,bicycle,original_scene_object,0.0
+9,185472,person,original_scene_object,1.78
+9,185472,hot air balloon,prompted_target,1.64
+10,255536,chair,original_scene_object,0.82
+10,255536,person,original_scene_object,0.65
+10,255536,umbrella,original_scene_object,3.08
+10,255536,silver robot,prompted_target,3.44

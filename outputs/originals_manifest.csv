@@ -1,0 +1,11 @@
+index,role,image_id,file_path,dataset,source_objects,num_source_objects
+1,original_untouched,459662,stage2_hallucinations_repo/images/originals/orig_01_coco_459662.png,MS COCO 2017 val2017,"chair, person",2
+2,original_untouched,460967,stage2_hallucinations_repo/images/originals/orig_02_coco_460967.png,MS COCO 2017 val2017,"bus, person",2
+3,original_untouched,493905,stage2_hallucinations_repo/images/originals/orig_03_coco_493905.png,MS COCO 2017 val2017,"chair, person",2
+4,original_untouched,227044,stage2_hallucinations_repo/images/originals/orig_04_coco_227044.png,MS COCO 2017 val2017,"bottle, cat, cup",3
+5,original_untouched,409198,stage2_hallucinations_repo/images/originals/orig_05_coco_409198.png,MS COCO 2017 val2017,"bench, person",2
+6,original_untouched,172877,stage2_hallucinations_repo/images/originals/orig_06_coco_172877.png,MS COCO 2017 val2017,"bottle, person",2
+7,original_untouched,396863,stage2_hallucinations_repo/images/originals/orig_07_coco_396863.png,MS COCO 2017 val2017,"horse, person",2
+8,original_untouched,176037,stage2_hallucinations_repo/images/originals/orig_08_coco_176037.png,MS COCO 2017 val2017,"backpack, bus, car, person",4
+9,original_untouched,367680,stage2_hallucinations_repo/images/originals/orig_09_coco_367680.png,MS COCO 2017 val2017,"bus, car, horse, person",4
+10,original_untouched,209222,stage2_hallucinations_repo/images/originals/orig_10_coco_209222.png,MS COCO 2017 val2017,"bench, car, person",3

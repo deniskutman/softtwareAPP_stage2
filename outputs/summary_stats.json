@@ -1,0 +1,10 @@
+{
+  "count_generated_images": 10,
+  "mean_target_area_pct": 3.41,
+  "std_target_area_pct": 9.0,
+  "median_target_area_pct": 0.0,
+  "min_target_area_pct": 0.0,
+  "max_target_area_pct": 28.82,
+  "mean_union_area_pct": 27.73,
+  "mean_overlap_pct": 3.2
+}
